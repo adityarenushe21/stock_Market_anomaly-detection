@@ -19,7 +19,7 @@ features = scaler.transform(features)
 X = create_sequences(features)
 
 # Detect anomaly
-errors, anomalies = detect_anomaly(X)
+errors, anomalies, labels = detect_anomaly(X)
 
 print("Total anomalies:", anomalies.sum())
 
