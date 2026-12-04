@@ -69,7 +69,7 @@ jobs:
           node-version: "22"
           cache: npm
           cache-dependency-path: frontend/package-lock.json
-      - run: npm ci
+      - run: npm install   # lock file from the original repo is out of sync
       - name: Lint
         run: npm run lint
       - name: Build

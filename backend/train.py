@@ -16,9 +16,9 @@ from features import add_features
 from model import LSTMAutoencoder
 from prepare import create_sequences, standardize
 
-EPOCHS = 40
+EPOCHS = 100
 BATCH_SIZE = 64
-PATIENCE = 5
+PATIENCE = 8
 VAL_FRACTION = 0.2
 
 
